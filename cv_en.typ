@@ -100,4 +100,5 @@ Political scientist and data analyst with six years of experience in the public 
 
 #seccion("Skills and languages")
 *Programming:* R (tidyverse, Shiny, R Markdown, Quarto), Python, SQL · *Version control:* Git, GitLab, GitHub \
-*Office:* MS Office, Google Workspace · *Languages:* Spanish (native), English (upper-intermediate, B2)
+*Other:* Looker Studio, SurveyMonkey, Canva, MS Office, Google Workspace \
+*Project management:* Trello, OpenProject · *Languages:* Spanish (native), English (upper-intermediate, B2)

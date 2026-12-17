@@ -54,9 +54,9 @@
 Data analyst with six years of experience working with large volumes of operational and administrative data. Hands-on experience building SQL and R data pipelines, data modeling for the data warehouse alongside data engineering teams, data quality control, and dashboards and automated reports for management teams. Led process automation projects. University lecturer in data analysis and NLP.
 
 #seccion("Skills")
-*Data:* SQL, data warehouse, R (tidyverse, dbplyr), Python · *Visualization:* Shiny, Quarto, Metabase, Flourish \
+*Data:* SQL, R (tidyverse, dbplyr), Python · *Visualization:* Shiny, Quarto, Looker Studio, Metabase, Flourish \
 *Automated reporting:* R Markdown, Quarto, Typst · *Version control:* Git, GitLab, GitHub \
-*Office:* MS Office, Google Workspace
+*Project management:* Trello, OpenProject · *Other:* SurveyMonkey, Canva, MS Office, Google Workspace
 
 #seccion("Experience")
 #puesto[Senior Data Analyst][Ministry of Health, Buenos Aires City Government][2023 – present]

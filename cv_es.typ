@@ -100,4 +100,5 @@ Politóloga y analista de datos con seis años de experiencia en el Estado, hoy 
 
 #seccion("Herramientas e idiomas")
 *Programación:* R (tidyverse, Shiny, R Markdown, Quarto), Python, SQL · *Versiones:* Git, GitLab, GitHub \
-*Ofimática:* MS Office, Google Workspace · *Idiomas:* español nativo, inglés intermedio-avanzado (B2)
+*Otras:* Looker Studio, SurveyMonkey, Canva, MS Office, Google Workspace \
+*Gestión de proyectos:* Trello, OpenProject · *Idiomas:* español nativo, inglés intermedio-avanzado (B2)

@@ -68,9 +68,9 @@ Politóloga y analista de datos con seis años de experiencia en el sector públ
 ]
 
 #puesto[Analista Especializada en Datos][Agencia de Acceso a la Información Pública][2022 – 2023]
-- Responsable del Índice de Transparencia Activa de los organismos nacionales: datos e informes con R y R Markdown, gráficos en Flourish y Metabase.
-- Evaluación de la metodología del Índice y estudios de percepción de responsables de acceso a la información y de organizaciones de la sociedad civil.
-- Programa de Archivos y Gestión Documental: informes sobre acceso a la información y protección de datos personales, y políticas de gestión documental.
+- Responsable del Índice de Transparencia Activa de los organismos nacionales: datos e informes con R y R Markdown.
+- Evaluación de la metodología del Índice y estudios de percepción de responsables de acceso y sociedad civil.
+- Archivos y Gestión Documental: informes sobre acceso a la información, datos personales y gestión documental.
 #publis[Evaluación de la metodología del Índice de Transparencia Activa (#link("https://www.argentina.gob.ar/sites/default/files/1er_informe_gestion_abr_2023_2.pdf")[1°], #link("https://www.argentina.gob.ar/sites/default/files/aaip_-_segundo_informe_del_proceso_de_evaluacion_del_indice_de_transparencia_activa.pdf")[2°] y #link("https://www.argentina.gob.ar/sites/default/files/evaluacion_del_ita_3deg_informe_1.pdf")[3° informe]) · #link("https://www.argentina.gob.ar/sites/default/files/guia_federal_de_transparencia.pdf")[Guía Federal de Transparencia Activa]]
 
 #puesto[Asesora en políticas de empleo][Subsecretaría de Empleo Público, Jefatura de Gabinete][2020 – 2022]
@@ -103,4 +103,5 @@ Politóloga y analista de datos con seis años de experiencia en el sector públ
 *Diplomaturas (2023):* Ciencias Sociales Computacionales (UNAB) · Archivística (UNTREF) · Gobierno Abierto (UNR)
 
 #seccion("Herramientas e idiomas")
-*Herramientas:* R (tidyverse, Shiny, Quarto), Python, SQL, Git · *Idiomas:* español nativo, inglés B2
+*Herramientas:* R (tidyverse, Shiny, Quarto), Python, SQL, Git, Looker Studio, SurveyMonkey, Canva \
+*Gestión de proyectos:* Trello, OpenProject · *Idiomas:* español nativo, inglés intermedio-avanzado (B2)

@@ -68,7 +68,7 @@ Political scientist and data analyst with six years of public-sector experience 
 ]
 
 #puesto[Specialized Data Analyst][National Agency for Access to Public Information][2022 – 2023]
-- Ran the Active Transparency Index for national agencies: data and reports in R and R Markdown, charts in Flourish.
+- Ran the Active Transparency Index for national agencies: data and reports in R and R Markdown.
 - Evaluated the Index methodology and conducted perception studies of access-to-information officers and civil society organizations.
 - For the Archives and Records Management program, wrote reports on access to information and personal data protection, and records management policies.
 #publis[Evaluation of the Active Transparency Index methodology (#link("https://www.argentina.gob.ar/sites/default/files/1er_informe_gestion_abr_2023_2.pdf")[1st], #link("https://www.argentina.gob.ar/sites/default/files/aaip_-_segundo_informe_del_proceso_de_evaluacion_del_indice_de_transparencia_activa.pdf")[2nd] and #link("https://www.argentina.gob.ar/sites/default/files/evaluacion_del_ita_3deg_informe_1.pdf")[3rd report]) · #link("https://www.argentina.gob.ar/sites/default/files/guia_federal_de_transparencia.pdf")[Federal Guide on Active Transparency]]
@@ -103,4 +103,5 @@ Political scientist and data analyst with six years of public-sector experience 
 *Diplomas (2023):* Computational Social Sciences (UNAB) · Archives (UNTREF) · Open Government (UNR)
 
 #seccion("Skills and languages")
-*Tools:* R (tidyverse, Shiny, Quarto), Python, SQL, Git · *Languages:* Spanish (native), English (B2)
+*Tools:* R (tidyverse, Shiny, Quarto), Python, SQL, Git, Looker Studio, SurveyMonkey, Canva \
+*Project management:* Trello, OpenProject · *Languages:* Spanish (native), English (upper-intermediate, B2)

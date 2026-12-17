@@ -54,9 +54,9 @@
 Analista de datos con seis años de experiencia trabajando con datos operativos y administrativos de gran volumen. Experiencia en pipelines en SQL y R, modelado de datos para data warehouse junto a equipos de ingeniería, control de calidad de datos, tableros e informes automatizados para equipos de gestión. Liderazgo de proyectos de automatización de procesos. Docente universitaria de análisis de datos y NLP.
 
 #seccion("Herramientas")
-*Datos:* SQL, R (tidyverse, dbplyr), Python · *Visualización:* Shiny, Quarto, Looker Studio, Flourish, Canva \
+*Datos:* SQL, R (tidyverse, dbplyr), Python · *Visualización:* Shiny, Quarto, Looker Studio, Metabase, Flourish \
 *Reportes automatizados:* R Markdown, Quarto, Typst · *Versionado:* Git, GitLab, GitHub \
-*Ofimática:* MS Office, Google Workspace
+*Gestión de proyectos:* Trello, OpenProject · *Otras:* SurveyMonkey, Canva, MS Office, Google Workspace
 
 #seccion("Experiencia laboral")
 #puesto[Analista de Datos Sr.][Ministerio de Salud, GCBA][2023 – actualidad]
