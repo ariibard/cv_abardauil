@@ -54,10 +54,11 @@ Political scientist and data analyst with six years of experience in the public 
 
 #seccion("Experience")
 #puesto[Senior Data Analyst][Ministry of Health, Buenos Aires City Government][2023 – present]
-- Identified patients and health services from electronic health records, including free text, using SQL and R.
-- Led the health cost recovery project: R automation of the supporting documentation for services billed to the SUMAR program and health insurers.
-- Built indicators and dashboards in Shiny and Quarto to track the rollout of the electronic health record.
-- Wrote procedures for the safe use of sensitive health data and took part in a free-text anonymization project.
+- Built R and SQL data pipelines to identify patients and health services in electronic health records, integrating structured data and free text.
+- Data modeling and data quality assurance for the data warehouse, with the data engineering team.
+- Led the automation of health cost recovery for the public health system (SUMAR program and health insurers).
+- Developed dashboards and KPIs in Shiny and Quarto for health, epidemiological and electronic health record monitoring.
+- Sensitive data governance: personal data protection procedures and an NLP-based anonymization project.
 #publis[
   #link("https://revistas.unlp.edu.ar/JAIIO/article/view/19873")[Automating health cost recovery] (JAIIO 2025) ·
   #link("https://revistas.unlp.edu.ar/JAIIO/article/view/19544")[Use of sensitive health data in management areas] (JAIIO 2025) ·

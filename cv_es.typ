@@ -54,10 +54,11 @@ Politóloga y analista de datos con seis años de experiencia en el Estado, hoy 
 
 #seccion("Experiencia laboral")
 #puesto[Analista de Datos Sr.][Ministerio de Salud, GCBA (GOGIES, DGSISAN)][2023 – actualidad]
-- Identificación de pacientes y prestaciones en la historia clínica electrónica, incluido el texto libre, con SQL y R.
-- Liderazgo del proyecto de recupero de gastos: automatización con R de la documentación que respalda las prestaciones ante el Programa SUMAR y las obras sociales.
-- Desarrollo de indicadores y tableros en Shiny y Quarto sobre la implementación de la historia clínica.
-- Elaboración de procedimientos para el uso seguro de datos sanitarios sensibles y participación en un proyecto de anonimización de texto libre.
+- Pipelines de datos en R y SQL para identificar pacientes y prestaciones en la historia clínica electrónica, integrando datos estructurados y texto libre.
+- Modelado de datos y aseguramiento de calidad del data warehouse, junto al equipo de ingeniería de datos.
+- Liderazgo de la automatización del recupero de gastos del sistema público de salud (SUMAR y obras sociales).
+- Tableros e indicadores en Shiny y Quarto para seguimiento sanitario, epidemiológico y de la historia clínica electrónica.
+- Gobernanza de datos sensibles: protocolos de protección de datos y proyecto de anonimización con NLP.
 #publis[
   #link("https://revistas.unlp.edu.ar/JAIIO/article/view/19873")[Automatización del recupero de gastos] (JAIIO 2025) ·
   #link("https://revistas.unlp.edu.ar/JAIIO/article/view/19544")[Uso de datos sanitarios sensibles en áreas de gestión] (JAIIO 2025) ·
