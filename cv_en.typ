@@ -87,7 +87,7 @@ Political scientist and data analyst with six years of experience in the public 
 - *Quantitative researcher, UNLaM* (2020 – present): projects on male fertility, social programs and state structure. #text(fill: gris, size: 8.3pt)[_Publications:_ #link("https://revista.estadisticaciudad.gob.ar/ojs/index.php/poblacionba/article/view/272")[Male fertility] (Población de Buenos Aires, 2026) · #link("https://repositoriocyt.unlam.edu.ar/handle/123456789/1506")[Changes and continuities in the Ministry of Social Development] (book chapter, 2023)]
 - *R en Buenos Aires* (2024 – present): part of the organizing team: workshops, talks and book clubs.
 - *Dicen los medios* (2021 – present): data mining of digital news media. Shiny apps: #link("https://dicenlosmedios.shinyapps.io/shiny-dlm/")[Dicen los medios] and #link("https://ariana-bard.shinyapps.io/seguridad-en-medios-digitales/")[Seguridad en medios]. Papers presented at SAAP 2021 and 2023.
-- *Social Innovation Hub (NIS)* (2024 – present): co-organizer of the Data Science and AI Lab. For the Argentine Book Chamber: publishing-sector reports from ISBN data, panel surveys of publishers and bookstores, and automated individual reports with R, Quarto and Typst.
+- *Social Innovation Hub (NIS)* (2024 – present): coordinator of a hub that drives projects with organizations. For the Argentine Book Chamber: publishing-sector reports from ISBN data, panel surveys of publishers and bookstores, and automated individual reports with R, Quarto and Typst.
 
 #seccion("Education")
 #grid(columns: (1fr, auto), row-gutter: 0.45em,

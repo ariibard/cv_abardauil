@@ -87,7 +87,7 @@ Politóloga y analista de datos con seis años de experiencia en el Estado, hoy 
 - *Investigadora en análisis cuantitativo, UNLaM* (2020 – actualidad): proyectos sobre fecundidad masculina, programas sociales y estructura del Estado. #text(fill: gris, size: 8.3pt)[_Publicaciones:_ #link("https://revista.estadisticaciudad.gob.ar/ojs/index.php/poblacionba/article/view/272")[Fecundidad masculina] (Población de Buenos Aires, 2026) · #link("https://repositoriocyt.unlam.edu.ar/handle/123456789/1506")[Cambios y continuidades en el Ministerio de Desarrollo Social] (cap. de libro, 2023)]
 - *R en Buenos Aires* (2024 – actualidad): equipo organizador: talleres, charlas y clubes de lectura.
 - *Dicen los medios* (2021 – actualidad): data mining de medios digitales. Apps en Shiny: #link("https://dicenlosmedios.shinyapps.io/shiny-dlm/")[Dicen los medios] y #link("https://ariana-bard.shinyapps.io/seguridad-en-medios-digitales/")[Seguridad en medios]. Ponencias en SAAP 2021 y 2023.
-- *Núcleo de Innovación Social* (2024 – actualidad): co-organizadora del Laboratorio de Ciencia de Datos e IA. Para la Cámara Argentina del Libro: informes de producción editorial con datos de ISBN, encuestas de panel a editoriales y librerías, e informes individuales automatizados con R, Quarto y Typst.
+- *Núcleo de Innovación Social* (2024 – actualidad): coordinadora del espacio, que impulsa proyectos con organizaciones. Para la Cámara Argentina del Libro: informes de producción editorial con datos de ISBN, encuestas de panel a editoriales y librerías, e informes individuales automatizados con R, Quarto y Typst.
 
 #seccion("Formación")
 #grid(columns: (1fr, auto), row-gutter: 0.45em,
